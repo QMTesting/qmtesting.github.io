@@ -15,7 +15,7 @@ permalink: /privacy/
 
 <h1>Privacy Policy</h1>
 
-<p><strong>Last updated: October 3, 2026</strong></p>
+<p><strong>Last updated: December 17, 2026</strong></p>
 
 <br /><br />
 
@@ -99,27 +99,78 @@ include:
   <li>Date and time of visits</li>
   <li>General Site interaction and performance information</li>
   <li>Your consent status</li>
+  <li>DNS and network request information</li>
+  <li>Network fingerprints and traffic patterns</li>
+  <li>Technical diagnostic and error information</li>
+  <li>Security, fraud prevention, and threat detection information</li>
 </ul>
-
 
 <h2>3. Website Hosting and Infrastructure</h2>
 
+<h3>GitHub Pages</h3>
+
 <p>
-QMSTesting uses third-party hosting, DNS, security, and infrastructure services
-to make the Site available and protect it from abuse.
+QMSTesting is hosted using <strong>GitHub Pages</strong>,
+a static website hosting service provided by GitHub.
 </p>
 
 <p>
-These providers may process technical information associated with requests to
-the Site, including IP addresses and other network information, for purposes
-such as delivering, maintaining, securing, and protecting their services.
+GitHub may process technical information associated with
+requests to the Site, including IP addresses, for purposes
+such as delivering, maintaining, and securing its services.
+GitHub records visitor IP addresses for security purposes,
+regardless of whether visitors are signed into GitHub.
 </p>
 
 <p>
-Third-party providers operate according to their own privacy policies and
-data-processing practices.
+For further information about GitHub's data-processing
+practices, please review the
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+   target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.
 </p>
 
+<h3>Cloudflare</h3>
+
+<p>
+QMSTesting uses <strong>Cloudflare</strong> for domain
+registration, Domain Name System (DNS) management,
+country detection, and applicable network infrastructure
+and security services.
+</p>
+
+<p>
+Depending on the services used and the Site's configuration,
+Cloudflare may process technical information, including
+IP addresses, DNS information, browser and device information,
+network fingerprints, request information, and network
+traffic patterns.
+</p>
+
+<p>
+This information may be used to operate, maintain, secure,
+and improve Cloudflare's services, prevent fraud and abuse,
+detect security threats, and maintain network performance
+and reliability.
+</p>
+
+<p>
+Cloudflare may process certain network data as an independent
+data controller for its own network operations, security,
+and threat intelligence purposes.
+</p>
+
+<p>
+Technical information necessary to deliver and secure the
+Site may be processed independently of your Google Analytics
+consent preferences.
+</p>
+
+<p>
+For further information about Cloudflare's data-processing
+practices, please review the
+<a href="https://www.cloudflare.com/privacypolicy/"
+   target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
+</p>
 
 <h2>4. Country Detection</h2>
 
@@ -308,7 +359,6 @@ Information may be used for purposes including:
   <li>Protecting the rights and security of QMSTesting and its visitors</li>
 </ul>
 
-
 <h2>10. Third-Party Service Providers</h2>
 
 <p>
@@ -316,27 +366,60 @@ QMSTesting does not sell personal information.
 </p>
 
 <p>
-Information may be processed by third-party services that help operate or
-support the Site, including:
+Information may be processed by third-party services that
+help operate or support the Site, including:
 </p>
 
 <ul>
-  <li><strong>Cloudflare</strong> — country detection and network or security services</li>
-  <li><strong>Google</strong> — Google Analytics</li>
-  <li><strong>Email service providers</strong> — communications sent to contact@qmstesting.com</li>
-  <li><strong>Hosting or source-control providers</strong> — website hosting and deployment</li>
-  <li><strong>Comment or spam-prevention providers</strong>, if such features are enabled</li>
+  <li>
+    <strong>GitHub</strong> — website hosting, source-control
+    management, and website deployment through GitHub Pages
+  </li>
+
+  <li>
+    <strong>Cloudflare</strong> — domain registration, DNS
+    management, country detection, network infrastructure,
+    security, and threat prevention services, as applicable
+  </li>
+
+  <li>
+    <strong>Google</strong> — Google Analytics 4 and
+    Google Consent Mode
+  </li>
+
+  <li>
+    <strong>Email service providers</strong> — communications
+    sent to contact@qmstesting.com
+  </li>
+
+  <li>
+    <strong>Comment or spam-prevention providers</strong>,
+    if such features are enabled
+  </li>
 </ul>
 
 <p>
-These providers operate according to their own privacy policies, terms, and
-legal obligations.
+These providers may process information on behalf of
+QMSTesting or independently for their own operational,
+security, and legal purposes, depending on the service
+and applicable privacy requirements.
 </p>
 
 <p>
-Information may also be disclosed where reasonably necessary to comply with
-law, a court order, a lawful government request, or to protect rights,
-security, visitors, or others.
+These providers operate according to their applicable
+privacy policies, terms, data-processing agreements,
+and legal obligations.
+</p>
+
+<p>
+QMSTesting remains responsible for personal information
+under its control in accordance with applicable privacy laws.
+</p>
+
+<p>
+Information may also be disclosed where reasonably necessary
+to comply with law, a court order, a lawful government
+request, or to protect rights, security, visitors, or others.
 </p>
 
 
@@ -388,12 +471,15 @@ legitimate operational, security, legal, or record-keeping requirements.
     Analytics information is retained according to the settings configured
     for the Analytics property and Google's applicable policies.
   </li>
-
+ 
   <li>
-    <strong>Infrastructure information:</strong>
-    Cloudflare, Google, hosting providers, and other service providers may
-    retain information according to their own policies.
+      <strong>Infrastructure information:</strong>
+      GitHub, Cloudflare, Google, and other service providers
+      may retain technical, network, operational, and security
+      information according to their applicable retention
+      policies, data-processing agreements, and legal obligations.
   </li>
+
 
 </ul>
 
@@ -424,11 +510,18 @@ These rights vary by jurisdiction and may be subject to legal exceptions.
 </p>
 
 <p>
-QMSTesting can generally act only on information under its control.
-Information held independently by third-party providers may need to be
-addressed directly with the applicable provider.
+QMSTesting can respond to privacy requests concerning
+personal information under its control, including information
+processed on its behalf by third-party service providers,
+where applicable.
 </p>
 
+<p>
+For information processed independently by third-party
+providers for their own purposes, such as certain network
+and security information processed by Cloudflare or GitHub,
+visitors may also contact the applicable provider directly.
+</p>
 
 <h2>14. Canadian Visitors</h2>
 
