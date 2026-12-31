@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Playwright and Azure DevOps: A Step-by-Step Test Automation Guide"
-categories: ["[Azure DevOps"]
+categories: ["Azure DevOps"]
 tags: [Playwright, Azure DevOps, Test Automation, Azure Pipelines, Software Testing, CI/CD]
 description: "Learn how to integrate Playwright with Azure DevOps Pipelines to automate browser testing, publish test results, and improve software quality."
 image: "https://res.cloudinary.com/dig9gupue/image/upload/v1798736685/playwright-azure-devops-test-automation_akei04.webp" 
