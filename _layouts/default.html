@@ -19,7 +19,15 @@
       <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}" />
     {% endif %}
 
-    <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
+	  <title>
+	  {%- if page.url == "/" -%}
+	    QMS Testing | software testing, test automation, and DevOps testing insights
+	  {%- elsif page.title -%}
+	    {{ page.title }}
+	  {%- else -%}
+	    {{ site.name }}
+	  {%- endif -%}
+	</title>	  
 
     {% include meta.html %}
 
