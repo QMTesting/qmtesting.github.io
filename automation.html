@@ -20,12 +20,6 @@ description: "Explore software test automation tutorials, tools, frameworks, bes
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  // If user lands on the page without ?page=, force ?page=1
-  const initialParams = new URLSearchParams(window.location.search);
-  if (!initialParams.has("page")) {
-    initialParams.set("page", 1);
-    window.history.replaceState({}, "", `${window.location.pathname}?${initialParams}`);
-  }
   
   const posts = [
     {% assign software_posts = site.posts | where_exp: "post", "post.categories contains 'Automation'" %}
@@ -42,11 +36,17 @@ document.addEventListener("DOMContentLoaded", function () {
   let currentPage = 1;
 
   function updateURL(page) {
-    const newParams = new URLSearchParams(window.location.search);
-    newParams.set("page", page);
-    window.history.replaceState({}, "", `${window.location.pathname}?${newParams}`);
+  const url = new URL(window.location.href);
+
+  if (page === 1) {
+    url.searchParams.delete("page");
+  } else {
+    url.searchParams.set("page", page);
   }
 
+  window.history.replaceState({}, "", url);
+  }
+  
   function renderPage(page) {
     const container = document.getElementById("related-posts-cat");
     const start = (page - 1) * resultsPerPage;
